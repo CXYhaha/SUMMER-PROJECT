@@ -1,0 +1,50 @@
+HELP.md
+target/
+**/target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**
+!**/src/test/**
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+
+### VS Code ###
+.vscode/
+
+### Frontend build ###
+node_modules/
+cloud-platform/vue3-app/dist/
+
+### Local infrastructure and runtime files ###
+cloud-platform/infra/downloads/
+cloud-platform/infra/runtime/
+cloud-platform/run/
+rabbitmq-data/
+*.pid
+*.log
+
+### Local backups and operating-system files ###
+database-backups/
+*.bak
+Thumbs.db
+.DS_Store

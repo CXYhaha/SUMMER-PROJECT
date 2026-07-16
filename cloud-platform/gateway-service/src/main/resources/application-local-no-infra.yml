@@ -1,0 +1,25 @@
+spring:
+  cloud:
+    nacos:
+      discovery:
+        enabled: false
+    gateway:
+      routes:
+        - id: product-service-local
+          uri: http://127.0.0.1:9001
+          predicates:
+            - Path=/api/products,/api/products/**
+          filters:
+            - StripPrefix=1
+        - id: recommendation-service-local
+          uri: http://127.0.0.1:9002
+          predicates:
+            - Path=/api/recommendations,/api/recommendations/**
+          filters:
+            - StripPrefix=1
+        - id: legacy-application-local
+          uri: http://127.0.0.1:8081
+          predicates:
+            - Path=/legacy/**
+          filters:
+            - StripPrefix=1
